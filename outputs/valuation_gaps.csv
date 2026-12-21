@@ -1,0 +1,168 @@
+player_name,team,position_group,age,matches,goals,assists,market_value_eur_m,predicted_eur_m,gap_pct,gap_eur_m
+Lucas Gourna-Douath,Hull City AFC,Midfield,22,11,1,1,6.0,28.7,378.0,22.7
+Fabio Carvalho,Brentford FC,Midfield,23,11,2,1,8.0,33.4,318.0,25.4
+Jaouen Hadjam,Brighton & Hove Albion FC,Defence,23,13,1,0,7.0,24.8,254.0,17.8
+Ben Davies,Tottenham Hotspur FC,Defence,33,9,1,0,3.0,10.2,240.0,7.2
+Luke Shaw,Manchester United FC,Defence,30,9,1,1,8.0,26.6,233.0,18.6
+Nobel Mendy,Hull City AFC,Defence,21,12,1,0,7.5,24.9,232.0,17.4
+Emersonn,Ipswich Town FC,Offence,21,15,3,1,8.0,25.4,217.0,17.4
+César Palacios,Fulham FC,Midfield,21,15,1,0,7.5,23.6,215.0,16.1
+Alysson,Aston Villa FC,Offence,20,14,6,0,10.0,31.0,210.0,21.0
+Emanuel Emegha,Chelsea FC,Offence,23,7,4,0,25.0,71.9,188.0,46.9
+Romeo Lavia,Chelsea FC,Midfield,22,15,1,1,22.0,50.8,131.0,28.8
+Malick Yalcouyé,Brighton & Hove Albion FC,Midfield,20,10,2,0,12.0,25.8,115.0,13.8
+Ryan Yates,Nottingham Forest FC,Midfield,28,14,1,0,7.0,14.1,101.0,7.1
+Taiwo Awoniyi,Coventry City FC,Offence,28,9,2,0,8.0,15.4,92.0,7.4
+Mathys Tel,Tottenham Hotspur FC,Offence,21,10,1,0,22.0,42.2,92.0,20.2
+João Pedro,Chelsea FC,Offence,24,6,5,3,80.0,151.6,90.0,71.6
+Víctor Muñoz,Liverpool FC,Offence,22,14,3,1,30.0,54.5,82.0,24.5
+Jay Dasilva,Coventry City FC,Defence,28,15,1,1,9.0,16.1,79.0,7.1
+Daichi Kamada,Crystal Palace FC,Midfield,29,15,1,3,10.0,17.8,78.0,7.8
+Joe Willock,Newcastle United FC,Midfield,26,14,2,1,14.0,24.5,75.0,10.5
+Abdoul Ouattara,Ipswich Town FC,Defence,20,15,1,2,15.0,25.9,73.0,10.9
+Ainsley Maitland-Niles,Everton FC,Defence,28,13,1,1,10.0,17.1,71.0,7.1
+Jayden Bogle,Leeds United FC,Defence,25,14,2,0,15.0,25.0,67.0,10.0
+Joshua Zirkzee,Manchester United FC,Offence,25,15,1,0,20.0,33.4,67.0,13.4
+Diego Gómez,Brighton & Hove Albion FC,Midfield,23,15,2,4,25.0,41.6,66.0,16.6
+James Maddison,Tottenham Hotspur FC,Midfield,29,12,3,0,20.0,33.0,65.0,13.0
+Jack Clarke,Ipswich Town FC,Offence,25,15,2,2,15.0,24.1,61.0,9.1
+Jair Paula,Nottingham Forest FC,Defence,21,14,1,0,15.0,24.0,60.0,9.0
+Eddie Nketiah,Crystal Palace FC,Offence,27,14,1,1,10.0,15.5,55.0,5.5
+Maxim De Cuyper,Brighton & Hove Albion FC,Defence,25,15,2,3,22.0,34.1,55.0,12.1
+Sorba Thomas,Hull City AFC,Offence,26,12,1,2,14.0,21.5,54.0,7.5
+Leif Davis,Ipswich Town FC,Defence,25,15,3,1,20.0,30.1,51.0,10.1
+Patrick Dorgu,Manchester United FC,Offence,21,11,1,2,35.0,52.8,51.0,17.8
+Julio Enciso,Ipswich Town FC,Midfield,22,15,2,3,25.0,37.5,50.0,12.5
+Justin Kluivert,AFC Bournemouth,Midfield,27,12,3,3,25.0,34.9,40.0,9.9
+Chema Andrés,Brighton & Hove Albion FC,Midfield,21,12,1,1,20.0,27.6,38.0,7.6
+Keane Lewis-Potter,Brentford FC,Defence,25,15,5,1,25.0,34.5,38.0,9.5
+Chuba Akpom,Ipswich Town FC,Offence,30,14,1,0,6.0,8.2,37.0,2.2
+Brian Madjo,Aston Villa FC,Offence,17,9,2,0,12.0,16.4,37.0,4.4
+Tim Iroegbunam,Hull City AFC,Midfield,23,9,1,0,18.0,24.5,36.0,6.5
+Florentino,Ipswich Town FC,Midfield,26,13,2,0,16.0,21.8,36.0,5.8
+Jaidon Anthony,Brentford FC,Offence,26,15,2,4,20.0,27.0,35.0,7.0
+Mohamed Cho,Hull City AFC,Offence,22,12,1,0,15.0,20.2,35.0,5.2
+Zian Flemming,Ipswich Town FC,Offence,27,13,2,0,12.0,16.1,34.0,4.1
+Lucas Bergvall,Tottenham Hotspur FC,Midfield,20,10,1,0,35.0,46.5,33.0,11.5
+Nicolas Jackson,Aston Villa FC,Offence,24,14,9,1,40.0,53.2,33.0,13.2
+Evanilson,AFC Bournemouth,Offence,26,15,6,5,35.0,46.1,32.0,11.1
+Rodrigo Muniz,Fulham FC,Offence,25,15,4,1,20.0,26.2,31.0,6.2
+Jefferson Lerma,Crystal Palace FC,Midfield,31,13,1,0,6.0,7.8,30.0,1.8
+Kenny Tete,Fulham FC,Defence,30,12,1,0,8.0,10.3,29.0,2.3
+Ben Chilwell,Crystal Palace FC,Defence,29,11,1,0,10.0,12.8,28.0,2.8
+Trai Hume,Sunderland AFC,Defence,24,15,1,2,22.0,28.0,27.0,6.0
+Archie Gray,Tottenham Hotspur FC,Defence,20,15,1,0,35.0,44.0,26.0,9.0
+Thierno Barry,Everton FC,Offence,26,15,7,2,30.0,37.1,24.0,7.1
+Conor Gallagher,Tottenham Hotspur FC,Midfield,26,15,1,0,32.0,39.3,23.0,7.3
+Wilson Isidor,Sunderland AFC,Offence,25,13,3,0,18.0,22.1,23.0,4.1
+James Justin,Leeds United FC,Defence,28,15,1,0,12.0,14.7,22.0,2.7
+Nilson Angulo,Sunderland AFC,Offence,22,15,1,1,17.0,20.8,22.0,3.8
+John McGinn,Aston Villa FC,Midfield,31,15,2,5,13.0,15.9,22.0,2.9
+Sean Longstaff,Leeds United FC,Midfield,28,15,2,1,15.0,18.2,21.0,3.2
+Jake O'Brien,Everton FC,Defence,25,15,1,0,18.0,20.7,15.0,2.7
+Vitaly Janelt,Brentford FC,Midfield,28,14,3,0,16.0,18.2,14.0,2.2
+Pedro Neto,Chelsea FC,Offence,26,15,3,5,60.0,68.3,14.0,8.3
+Dominic Calvert-Lewin,Leeds United FC,Offence,29,15,7,2,22.0,24.6,12.0,2.6
+Dominic Solanke,Tottenham Hotspur FC,Offence,28,15,2,1,28.0,31.4,12.0,3.4
+Dara O'Shea,Ipswich Town FC,Defence,27,15,1,0,16.0,17.7,11.0,1.7
+Jack Hinshelwood,Brighton & Hove Albion FC,Midfield,21,10,3,0,28.0,31.0,11.0,3.0
+Charalampos Kostoulas,Brighton & Hove Albion FC,Offence,19,15,4,2,25.0,27.6,10.0,2.6
+Bruno Fernandes,Manchester United FC,Midfield,31,15,5,4,35.0,38.3,9.0,3.3
+Marcus Tavernier,AFC Bournemouth,Offence,27,15,6,1,25.0,27.2,9.0,2.2
+Jan Paul van Hecke,Tottenham Hotspur FC,Defence,25,14,2,0,45.0,49.0,9.0,4.0
+James Hill,AFC Bournemouth,Defence,24,15,1,1,23.0,24.3,6.0,1.3
+Johan Manzambi,Aston Villa FC,Midfield,20,12,3,5,50.0,52.7,5.0,2.7
+Morgan Rogers,Chelsea FC,Midfield,23,15,6,2,90.0,94.9,5.0,4.9
+Levi Colwill,Chelsea FC,Defence,23,15,2,0,50.0,51.8,4.0,1.8
+Anan Khalaili,Crystal Palace FC,Defence,21,15,1,0,23.0,23.8,3.0,0.8
+Rayan Cherki,Manchester City FC,Midfield,22,14,5,2,90.0,91.7,2.0,1.7
+Yann Gboho,Coventry City FC,Offence,25,10,1,0,18.0,18.2,1.0,0.2
+Liam Delap,Nottingham Forest FC,Offence,23,13,4,0,28.0,28.3,1.0,0.3
+Tyler Dibling,Everton FC,Offence,20,15,1,0,17.0,17.2,1.0,0.2
+Riccardo Calafiori,Arsenal FC,Defence,24,15,1,2,55.0,55.2,0.0,0.2
+Yeremi Pino,Crystal Palace FC,Offence,23,14,3,2,30.0,30.1,0.0,0.1
+Enzo Le Fée,Sunderland AFC,Midfield,26,12,3,1,28.0,27.8,-1.0,-0.2
+Joško Gvardiol,Manchester City FC,Defence,24,15,1,4,70.0,69.0,-1.0,-1.0
+Rio Ngumoha,Liverpool FC,Offence,17,15,1,1,30.0,29.6,-1.0,-0.4
+Yasin Ayari,Brighton & Hove Albion FC,Midfield,22,14,3,1,35.0,34.5,-1.0,-0.5
+Florian Wirtz,Liverpool FC,Midfield,23,15,3,5,100.0,98.4,-2.0,-1.6
+Joshua King,Fulham FC,Midfield,19,14,2,1,25.0,24.1,-4.0,-0.9
+Bradley Barcola,Liverpool FC,Offence,23,12,1,4,70.0,67.5,-4.0,-2.5
+Kai Havertz,Arsenal FC,Offence,26,15,5,1,55.0,53.0,-4.0,-2.0
+Ryan Sessegnon,Fulham FC,Defence,26,11,1,0,22.0,20.9,-5.0,-1.1
+Mohammed Kudus,Tottenham Hotspur FC,Offence,25,14,1,3,50.0,47.5,-5.0,-2.5
+Brenden Aaronson,Leeds United FC,Midfield,25,14,1,0,22.0,21.0,-5.0,-1.0
+William Osula,Newcastle United FC,Offence,22,11,1,2,28.0,26.6,-5.0,-1.4
+Sidiki Cherif,Coventry City FC,Offence,19,12,1,0,18.0,16.9,-6.0,-1.1
+James Tarkowski,Everton FC,Defence,33,12,1,1,5.0,4.7,-6.0,-0.3
+Emiliano Buendía,Aston Villa FC,Midfield,29,15,1,2,16.0,14.8,-7.0,-1.2
+Iliman Ndiaye,Manchester City FC,Offence,26,15,1,4,55.0,50.9,-7.0,-4.1
+Youri Tielemans,Manchester United FC,Midfield,29,15,1,1,30.0,27.8,-7.0,-2.2
+Jean-Philippe Mateta,Crystal Palace FC,Offence,28,7,5,0,30.0,27.9,-7.0,-2.1
+Noah Okafor,Leeds United FC,Offence,26,13,4,0,25.0,22.8,-9.0,-2.2
+Kristoffer Ajer,Brentford FC,Defence,28,14,2,0,18.0,16.3,-9.0,-1.7
+Daizen Maeda,Ipswich Town FC,Offence,28,15,1,0,13.0,11.8,-9.0,-1.2
+Tyrick Mitchell,Crystal Palace FC,Defence,26,13,2,0,25.0,22.8,-9.0,-2.2
+Brian Brobbey,Sunderland AFC,Offence,24,9,3,0,30.0,26.8,-11.0,-3.2
+Lewis Dunk,Brighton & Hove Albion FC,Defence,34,10,1,0,3.5,3.1,-11.0,-0.4
+Tyrique George,Everton FC,Offence,20,15,1,0,20.0,17.6,-12.0,-2.4
+Martin Ødegaard,Arsenal FC,Midfield,27,15,5,1,65.0,57.0,-12.0,-8.0
+Amine Adli,AFC Bournemouth,Offence,26,9,1,0,20.0,17.5,-12.0,-2.5
+Hugo Larsson,Fulham FC,Midfield,21,11,1,0,28.0,24.7,-12.0,-3.3
+Igor Jesus,Nottingham Forest FC,Offence,25,10,2,0,25.0,21.8,-13.0,-3.2
+Cole Palmer,Chelsea FC,Midfield,24,15,4,3,100.0,84.5,-16.0,-15.5
+Oscar Bobb,Fulham FC,Offence,22,11,1,1,28.0,23.1,-17.0,-4.9
+Dango Ouattara,Brentford FC,Offence,24,15,2,3,35.0,28.6,-18.0,-6.4
+Yegor Yarmolyuk,Brentford FC,Midfield,22,12,1,1,32.0,26.3,-18.0,-5.7
+Anthony Elanga,Newcastle United FC,Offence,24,10,2,1,32.0,26.1,-18.0,-5.9
+Cody Gakpo,Liverpool FC,Offence,27,10,1,3,60.0,47.6,-21.0,-12.4
+Harvey Barnes,Newcastle United FC,Offence,28,15,6,2,32.0,25.2,-21.0,-6.8
+Jeremy Doku,Manchester City FC,Offence,24,11,1,3,75.0,59.3,-21.0,-15.7
+João Gomes,Aston Villa FC,Midfield,25,12,2,2,40.0,31.5,-21.0,-8.5
+Noni Madueke,Arsenal FC,Offence,24,15,2,0,50.0,39.4,-21.0,-10.6
+Antoine Semenyo,Manchester City FC,Offence,26,10,2,3,80.0,60.6,-24.0,-19.4
+Elliot Anderson,Manchester City FC,Midfield,23,15,1,2,75.0,56.1,-25.0,-18.9
+Ezri Konsa,Arsenal FC,Defence,28,14,1,0,40.0,29.4,-26.0,-10.6
+Dan Ndoye,Nottingham Forest FC,Offence,25,15,3,1,32.0,23.5,-27.0,-8.5
+Neco Williams,Nottingham Forest FC,Defence,25,15,1,0,28.0,20.5,-27.0,-7.5
+Phil Foden,Manchester City FC,Midfield,26,13,1,2,70.0,50.9,-27.0,-19.1
+Alexander Isak,Liverpool FC,Offence,26,14,7,0,85.0,60.8,-28.0,-24.2
+Jacob Murphy,Newcastle United FC,Offence,31,15,1,3,12.0,8.6,-28.0,-3.4
+Leon Goretzka,Aston Villa FC,Midfield,31,9,1,0,12.0,8.5,-29.0,-3.5
+Kevin Schade,Brentford FC,Offence,24,15,4,0,35.0,24.9,-29.0,-10.1
+Kiernan Dewsbury Hall,Everton FC,Midfield,27,15,4,1,35.0,25.0,-29.0,-10.0
+Bryan Mbeumo,Manchester United FC,Offence,26,15,5,1,75.0,52.4,-30.0,-22.6
+Marc Guéhi,Manchester City FC,Defence,25,15,1,1,70.0,48.1,-31.0,-21.9
+Callum Wilson,Brentford FC,Offence,34,12,2,0,4.0,2.7,-32.0,-1.3
+Matias Fernandez-Pardo,Newcastle United FC,Offence,21,9,2,0,35.0,23.4,-33.0,-11.6
+Jurrien Timber,Arsenal FC,Defence,24,12,1,0,70.0,46.8,-33.0,-23.2
+Michael Kayode,Brentford FC,Defence,21,15,1,1,40.0,26.6,-34.0,-13.4
+Jacob Ramsey,Newcastle United FC,Midfield,25,11,1,0,35.0,22.3,-36.0,-12.7
+Gonzalo García,Fulham FC,Offence,22,15,1,0,30.0,19.1,-36.0,-10.9
+Anton Stach,Leeds United FC,Midfield,27,14,1,0,28.0,17.9,-36.0,-10.1
+Ibrahim M'Baye,Aston Villa FC,Offence,18,13,1,2,30.0,19.0,-37.0,-11.0
+Lewis Hall,Newcastle United FC,Defence,21,15,1,1,40.0,24.6,-38.0,-15.4
+Dominik Szoboszlai,Liverpool FC,Midfield,25,13,3,1,100.0,61.1,-39.0,-38.9
+Matheus Cunha,Manchester United FC,Offence,27,14,3,2,75.0,45.6,-39.0,-29.4
+Omar Marmoush,Tottenham Hotspur FC,Offence,27,15,1,1,50.0,30.2,-40.0,-19.8
+Erling Haaland,Manchester City FC,Offence,25,15,13,0,200.0,116.5,-42.0,-83.5
+Eberechi Eze,Arsenal FC,Midfield,27,15,2,0,65.0,37.5,-42.0,-27.5
+Enzo Fernández,Manchester City FC,Midfield,25,14,3,0,90.0,52.5,-42.0,-37.5
+Jørgen Strand Larsen,Crystal Palace FC,Offence,26,13,3,1,40.0,23.0,-43.0,-17.0
+Sven Botman,Newcastle United FC,Defence,26,15,1,0,35.0,19.2,-45.0,-15.8
+Alex Scott,AFC Bournemouth,Midfield,22,11,1,1,50.0,26.9,-46.0,-23.1
+Malick Thiaw,Newcastle United FC,Defence,24,15,1,1,45.0,24.3,-46.0,-20.7
+Moisés Caicedo,Chelsea FC,Midfield,24,11,1,1,100.0,52.6,-47.0,-47.4
+Bukayo Saka,Arsenal FC,Offence,24,7,3,0,110.0,58.5,-47.0,-51.5
+Morgan Gibbs-White,Nottingham Forest FC,Midfield,26,14,3,4,70.0,36.3,-48.0,-33.7
+Bruno Guimarães,Arsenal FC,Midfield,28,14,3,0,70.0,36.7,-48.0,-33.3
+Thiago,Brentford FC,Offence,24,12,3,2,65.0,31.8,-51.0,-33.2
+Alexis Mac Allister,Liverpool FC,Midfield,27,14,1,0,70.0,33.3,-52.0,-36.7
+Alex Iwobi,Fulham FC,Midfield,30,15,1,0,20.0,9.3,-53.0,-10.7
+Bazoumana Touré,Newcastle United FC,Offence,20,13,1,0,40.0,18.1,-55.0,-21.9
+Estevao,Chelsea FC,Offence,19,15,2,0,80.0,35.0,-56.0,-45.0
+Yoane Wissa,Newcastle United FC,Offence,29,15,1,1,25.0,11.0,-56.0,-14.0
+Gabriel Magalhães,Arsenal FC,Defence,28,15,2,0,75.0,32.5,-57.0,-42.5
+Adam Wharton,Crystal Palace FC,Midfield,22,15,1,1,70.0,24.9,-64.0,-45.1
+Luka Vušković,Brighton & Hove Albion FC,Defence,19,15,1,0,60.0,19.3,-68.0,-40.7
+Rayan,AFC Bournemouth,Offence,19,15,1,0,60.0,15.8,-74.0,-44.2
